@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UPSS-35 Weather App</title>
+
+    <link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Philosopher:wght@400;700&display=swap" rel="stylesheet">
+   <link rel="icon" href="./images/logo.png">
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+<body>
+
+<header>
+
+<div class="logo">
+    <img src="./images/logo.png" alt="Logo">
+</div>
+
+<div class="title">
+    <h1>🌦 Weather App</h1>
+</div>
+
+<div class="school">
+    <h2>UPSS-35</h2>
+</div>
+
+</header>
+
+<div class="container">
+
+<div class="search-box">
+
+<input type="text"
+id="city"
+placeholder="Enter City Name">
+
+<button id="searchBtn">
+<i class="fa-solid fa-magnifying-glass"></i>
+Search
+</button>
+
+<button id="locationBtn">
+<i class="fa-solid fa-location-crosshairs"></i>
+Current Location
+</button>
+
+</div>
+
+<div class="weather-card">
+
+<h2 id="cityName">Karachi</h2>
+
+<h1 id="temp">--°C</h1>
+
+<p id="weather">Weather Status</p>
+
+<div class="details">
+
+<div class="box">
+<i class="fa-solid fa-droplet"></i>
+<p>Humidity</p>
+<h3 id="humidity">--%</h3>
+</div>
+
+<div class="box">
+<i class="fa-solid fa-wind"></i>
+<p>Wind</p>
+<h3 id="wind">-- km/h</h3>
+</div>
+
+<div class="box">
+<i class="fa-solid fa-temperature-half"></i>
+<p>Feels Like</p>
+<h3 id="feels">--°C</h3>
+</div>
+
+</div>
+
+</div>
+
+<div class="forecast">
+
+<h2>7-Day Forecast</h2>
+
+<div id="forecastContainer">
+
+</div>
+
+</div>
+
+<div class="earthquake">
+
+<h2>🌍 Latest Earthquake</h2>
+
+<div id="quakeData">
+
+No Earthquake Data
+
+</div>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
